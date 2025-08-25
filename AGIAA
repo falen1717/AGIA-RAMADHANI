@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Situs Bucin</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-pink-50 text-gray-900 font-sans">
+
+  <!-- Hero / Judul -->
+  <section class="min-h-screen flex flex-col justify-center items-center text-center px-4">
+    <h1 class="text-4xl sm:text-6xl font-bold text-pink-600 animate-bounce">
+      💕HII AGIAA 💕
+    </h1>
+    <p class="mt-4 text-lg text-gray-600 max-w-md">
+    sorry ya baru bikinin sekarang soalnya baru ada waktu kosongg
+    </p>
+    <button onclick="scrollToId('kata')" class="mt-6 px-6 py-3 bg-pink-500 text-white rounded-full shadow hover:bg-pink-600 transition">
+      Lihat Pesan
+    </button>
+  </section>
+
+  <!-- Kata-kata Bucin -->
+  <section id="kata" class="py-20 bg-white">
+    <div class="max-w-3xl mx-auto text-center px-4">
+      <h2 class="text-3xl font-bold text-pink-600 mb-6">Kata-Kata Untuk Kamu</h2>
+      <p class="text-lg text-gray-700 leading-relaxed">
+        Aku nggak butuh kata-kata puitis dari buku... <br>
+        SEMANGATT YAA SEKOLAA NYAA.  <br><br>
+        ,<br>
+        bingung banget mau masukin teks apalagi hehe. 
+      </p>
+    </div>
+  </section>
+
+  <!-- Galeri Foto -->
+  <section class="py-20 bg-pink-50">
+    <div class="max-w-5xl mx-auto px-4 text-center">
+      <h2 class="text-3xl font-bold text-pink-600 mb-6">Kenangan Kita</h2>
+      <div class="grid sm:grid-cols-2 md:grid-cols-3 gap-6">
+        <div class="bg-white rounded-xl shadow p-4">
+          <img src="foto1.jpg" alt="Foto 1" class="rounded-lg w-full h-56 object-cover">
+        </div>
+        <div class="bg-white rounded-xl shadow p-4">
+          <img src="foto2.jpg" alt="Foto 2" class="rounded-lg w-full h-56 object-cover">
+        </div>
+        <div class="bg-white rounded-xl shadow p-4">
+          <img src="foto3.jpg" alt="Foto 3" class="rounded-lg w-full h-56 object-cover">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-white text-center py-6 text-gray-600 text-sm">
+    DIBUAT OLEH FALEN
+  </footer>
+
+  <script>
+    function scrollToId(id) {
+      document.getElementById(id).scrollIntoView({ behavior: "smooth" });
+    }
+  </script>
+</body>
+</html>
